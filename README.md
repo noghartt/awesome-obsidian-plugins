@@ -44,6 +44,7 @@ Take this into account.
 - [Moonlight](https://github.com/kartik-karz/moonlight-obsidian) - A dark/light theme to Obisidian.
 - [Discordian](https://github.com/radekkozak/discordian) - Dark theme inspired by Discord.
 - [Molecule](https://github.com/manassadasivuni/obsidian-molecule) - A light theme to Obsidian.
+- [Obsidian Theme Designer](https://github.com/XiangyuSu611/obsidian-theme-designer) - A Claude Code skill for designing Obsidian themes visually in the browser — style direction, color palette, font showcase, dual light/dark mode preview, and automated font installation. No CSS knowledge needed.
 
 ## Contributing
 
